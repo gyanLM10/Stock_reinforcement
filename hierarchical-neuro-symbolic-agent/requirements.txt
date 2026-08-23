@@ -1,0 +1,29 @@
+# Hierarchical Neuro-Symbolic Trading Agent
+# ==========================================
+# Core dependencies for the full system.
+
+# Deep Learning & RL
+torch>=2.1.0
+numpy>=1.24.0
+pandas>=2.0.0
+gymnasium>=0.29.0
+
+# Distributed Training
+ray[rllib]>=2.9.0
+
+# MLOps & Tracking
+wandb>=0.16.0
+
+# LLM Agent Orchestration
+langgraph>=0.2.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+
+# Structured Data Validation
+pydantic>=2.5.0
+
+# Model Context Protocol
+mcp>=2.0.0
+
+# Rust Extension Build Tool
+maturin>=1.4.0
